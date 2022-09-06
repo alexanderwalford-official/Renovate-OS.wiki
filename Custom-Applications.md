@@ -1,0 +1,1 @@
+If you're interested in creating custom applications for Renovate OS then you've come to the right place!
