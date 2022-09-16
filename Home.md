@@ -1,1 +1,1 @@
-Welcome to the Renovate-OS wiki!
+Welcome to the Renovate-OS wiki! All the pages that you see in the Wiki are currently being written up as the operating system is developed so don't expect much for now. 
