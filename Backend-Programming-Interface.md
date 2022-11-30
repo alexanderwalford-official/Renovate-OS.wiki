@@ -2,7 +2,7 @@
 Every process that is marked as “live” in the process stack will be executed when the “p_exec()” method is called. After this has occurred, the process stack is updated with new values.
 The methods required to create a process:
 
-`p_create(ID_HERE);`
+`p_create(CODE_HERE);`
 To create a process, we must first add it to an array of data structures (our process stack). However, it is defined as dead (0). 
 The ID is assigned based on the current process stack count, incremented by 1. Predicted execution time is defined by the length of the instruction string divided by 0.01. Other fields are filled as relevant. The global variable used to store the number of processes in the process stack is then increased.
 
